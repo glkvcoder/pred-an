@@ -1,0 +1,98 @@
+{
+  "normal_reference_rows": 5643,
+  "normal_reference_start": "2020-02-08 13:30:47",
+  "normal_reference_end": "2020-02-08 15:11:08",
+  "normal_control_rows": 3762,
+  "primary_method": "regime_mad",
+  "startup_seconds": 120,
+  "max_gap_seconds": 5,
+  "process_sensors": [
+    "Accelerometer1RMS",
+    "Accelerometer2RMS",
+    "Current",
+    "Pressure",
+    "Volume Flow RateRMS"
+  ],
+  "reference": {
+    "mean": {
+      "Accelerometer1RMS": 0.21069679762537658,
+      "Accelerometer2RMS": 0.26976187347155767,
+      "Current": 2.4088155847953217,
+      "Pressure": 0.11032435052277155,
+      "Temperature": 89.79667717526138,
+      "Thermocouple": 28.014370423533585,
+      "Voltage": 228.5719202551834,
+      "Volume Flow RateRMS": 124.47773631047316
+    },
+    "std": {
+      "Accelerometer1RMS": 0.004292504067487137,
+      "Accelerometer2RMS": 0.003986499809851525,
+      "Current": 0.4834715046810746,
+      "Pressure": 0.25419496553709,
+      "Temperature": 0.6398088289181476,
+      "Thermocouple": 0.5850912217687393,
+      "Voltage": 10.910858220325432,
+      "Volume Flow RateRMS": 1.5894555887205435
+    },
+    "median": {
+      "Accelerometer1RMS": 0.211963,
+      "Accelerometer2RMS": 0.268484,
+      "Current": 2.54862,
+      "Pressure": 0.054711,
+      "Temperature": 89.7087,
+      "Thermocouple": 28.0925,
+      "Voltage": 228.856,
+      "Volume Flow RateRMS": 125.0
+    },
+    "mad_scale": {
+      "Accelerometer1RMS": 0.0032083463999999988,
+      "Accelerometer2RMS": 0.004606438200000039,
+      "Current": 0.38298523200000045,
+      "Pressure": 1e-12,
+      "Temperature": 0.6822925199999794,
+      "Thermocouple": 0.7387795800000005,
+      "Voltage": 9.085372799999979,
+      "Volume Flow RateRMS": 1.4826
+    },
+    "scale_floor": {
+      "Accelerometer1RMS": 0.0008020865999999997,
+      "Accelerometer2RMS": 0.0011516095500000098,
+      "Current": 0.09574630800000011,
+      "Pressure": 1e-12,
+      "Temperature": 0.17057312999999485,
+      "Thermocouple": 0.18469489500000014,
+      "Voltage": 2.2713431999999947,
+      "Volume Flow RateRMS": 0.37065
+    }
+  },
+  "selected": {
+    "global_z": {
+      "method": "global_z",
+      "scope": "all",
+      "window_seconds": 0,
+      "threshold": 58.18321503711598,
+      "validation_f1": 0.7320863829402728
+    },
+    "local_mad": {
+      "method": "local_mad",
+      "scope": "all",
+      "window_seconds": 0,
+      "threshold": 5.362201537838924,
+      "validation_f1": 0.6353587929118661
+    },
+    "rolling_mad": {
+      "method": "rolling_mad",
+      "scope": "process",
+      "window_seconds": 30,
+      "threshold": 2.6712532038311125,
+      "validation_f1": 0.7675270873167622
+    },
+    "regime_mad": {
+      "method": "regime_mad",
+      "scope": "process",
+      "window_seconds": 30,
+      "threshold": 2.6712532038311125,
+      "validation_f1": 0.7981438515081206
+    }
+  }
+}
